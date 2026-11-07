@@ -113,7 +113,7 @@ them, and remove unneeded copies only while AmiMAIL is not running.
 
 ## ⚙️ Requirements
 
-- **AmigaOS 3.2+**
+- **AmigaOS 3.2+** or **AmigaOS 3.3 Beta**
 - 68020 CPU or newer
 - ReAction
 - TCP/IP stack with `bsdsocket.library` V4
