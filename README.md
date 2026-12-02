@@ -1,6 +1,6 @@
-# ![Logo](https://github.com/Andiweli/AmiMAIL/blob/main/images/mail-icon.png) AmiMAIL
+# ![Logo](https://github.com/Andiweli/AmiMAIL/blob/main/images/mail-icon.png) AmiMAIL Free
 
-**A native Mail client for AmigaOS 3.2+ — built with ReAction, IMAP, SMTP and AmiSSL.**
+**A free native Mail client for AmigaOS 3.2+ — built with ReAction, IMAP, SMTP and AmiSSL.**
 
 ![Version](https://img.shields.io/badge/version-2.3.1-blue)
 ![AmigaOS](https://img.shields.io/badge/AmigaOS-3.2%2B-orange)
@@ -14,12 +14,12 @@
 
 > [!IMPORTANT]
 > Starting with version 3.0, AmiMAIL will be available [also on itch.io](https://andiweli.itch.io/amimail) as a more professional paid product.  
-> A great deal of time and effort has gone into this project, and in return, you get a product that has become highly refined. The program will of course continue to be free available on Aminet and GitHub, but in the existing version 2.3.1 without any further feature improvements, which is more than sufficient for basic needs. However, if you would like to support my work and future development, you can purchase this paid version on [itch.io](https://andiweli.itch.io/amimail) where you will receive future feature updates as well.  
+> A great deal of time and effort has gone into this project, and in return, you get a product that has become highly refined. The program will of course continue to be free available on Aminet and GitHub, but without any further feature improvements (only security updates), which is more than sufficient for basic needs. However, if you would like to support my work and future development, you can purchase the paid version on [itch.io](https://andiweli.itch.io/amimail) where you will receive future feature updates as well.  
 > Thank you so much for your support!
 
 ## 🌐 About
 
-AmiMAIL is a lightweight native **Email client for AmigaOS 3.2+** (NOT AmigaOS 3.9, 4.x or Coffin because those are older). It provides a classic ReAction interface while connecting directly to any **IMAP and SMTP over AmiSSL/TLS**. Messages remain on the server and are accessed live through IMAP. AmiMAIL does **not** maintain a local offline mail database.
+AmiMAIL Free is a lightweight native **Email client for AmigaOS 3.2+** (NOT AmigaOS 3.9, 4.x or Coffin because those are older). It provides a classic ReAction interface while connecting directly to any **IMAP and SMTP over AmiSSL/TLS**. Messages remain on the server and are accessed live through IMAP. AmiMAIL does **not** maintain a local offline mail database.
 
 ![AmiMAIL App screen](https://github.com/Andiweli/AmiMAIL/blob/main/images/amimail1.jpg)
 ![AmiMAIL App screen with configuration requester](https://github.com/Andiweli/AmiMAIL/blob/main/images/amimail2.jpg)
