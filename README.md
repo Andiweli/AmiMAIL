@@ -77,6 +77,52 @@ A native AmigaOS 3.2+ mail client with a ReAction interface.
 - Access messages directly through IMAP without a permanent offline mailbox database.
 - Process temporary mail and attachments on disk, retaining recovery copies after failed or uncertain transfers.
 
+## AmiMAIL Paid (Pro) vs. AmiMAIL Free
+
+| Feature | Pro 3.x | Free 2.3.1 |
+|---|:---:|:---:|
+| **The basics** | | |
+| Multiple IMAP/SMTP accounts, SSL/TLS & STARTTLS (AmiSSL) | ✔ | ✔ |
+| Drafts, nested folders, attachments, address book | ✔ | ✔ |
+| Herald notifications, English & German interface | ✔ | ✔ |
+| **Systems** | | |
+| AmigaOS 3.2 / 3.3 | ✔ | ✔ |
+| AmigaOS 3.9 (with or without BoingBags) & AmigaOS 4.1 – one executable | ✔ | ✘ |
+| Mouse wheel via NewMouse on OS 3.9 | ✔ | ✘ |
+| ReAction version check – clear message instead of a crash | ✔ | ✘ |
+| **HTML view (new in 3.4)** | | |
+| HTML mails with layout: tables, colors, fonts, links | ✔ | ✘ |
+| Embedded images (GIF, PNG, JPEG, BMP) | ✔ | ✘ |
+| Privacy-friendly remote images: no cookies, no referer, no tracking pixels | ✔ | ✘ |
+| Safe HTML: scripts and forms are removed | ✔ | ✘ |
+| Show selected senders as plain text | ✔ | ✘ |
+| **Message list & preview** | | |
+| Conversation view `[+]`/`[-]` | ✔ | ✘ |
+| Search by subject & sender (Right-Amiga+F) | ✔ | ✘ |
+| Selectable, saved columns & attachment column | ✔ | ✘ |
+| Header area (From, To, Cc, Date, Subject), can be hidden | ✔ | ✘ |
+| MultiView-style keyboard scrolling | ✔ | ✘ |
+| Faster sorting, scroll position kept after delete/move | ✔ | ✘ |
+| **Accounts & compose** | | |
+| Unread count in account tab, e.g. "Work (3)" | ✔ | colored tab only |
+| Apply settings to all accounts, folder state per account | ✔ | ✘ |
+| Address book autocomplete in To, Cc and Bcc | ✔ | ✘ |
+| Multiple attachments at once & drag & drop from Workbench | ✔ | ✘ |
+| Send confirmation with retry on failure | ✔ | ✘ |
+| "Add sender to contacts" & improved vCard/CSV import | ✔ | ✘ |
+| **Security & reliability** | | |
+| Clear TLS & certificate messages (self-signed, expired, wrong host) | ✔ | ✘ |
+| Credentials never left in freed memory | ✔ | ✘ |
+| Auto-reconnect when the IMAP server drops the connection | ✔ | ✘ |
+| More tolerant decoding (broken MIME, Windows-1252) | ✔ | ✘ |
+| AmiSSL crash on OS 3.3 fixed | ✔ | ✘ |
+| **Updates & extras** | | |
+| Future new features | ✔ | ✘ |
+| Future servcie updates | ✔ | ✔ |
+| Price | from 7.99 € | Free (this repo & Aminet) |
+
+**[Get AmiMAIL Pro on itch.io](https://andiweli.itch.io/amimail)** for HTML mail, OS 3.9/4.1 support and ongoing development – or start with AmiMAIL Free and upgrade later.
+
 ## 🔐 Account Security
 
 ### Stored credentials
