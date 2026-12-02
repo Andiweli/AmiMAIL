@@ -118,7 +118,7 @@ A native AmigaOS 3.2+ mail client with a ReAction interface.
 | AmiSSL crash on OS 3.3 fixed | ✔ | ✘ |
 | **Updates & extras** | | |
 | Future new features | ✔ | ✘ |
-| Future servcie updates | ✔ | ✔ |
+| Future service updates | ✔ | ✔ |
 | Price | from 7.99 € | Free (this repo & Aminet) |
 
 **[Get AmiMAIL Pro on itch.io](https://andiweli.itch.io/amimail)** for HTML mail, OS 3.9/4.1 support and ongoing development – or start with AmiMAIL Free and upgrade later.
