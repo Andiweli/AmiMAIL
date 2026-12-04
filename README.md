@@ -83,7 +83,7 @@ A native AmigaOS 3.2+ mail client with a ReAction interface.
 
 ## AmiMAIL Paid (Pro) vs. AmiMAIL Free
 
-| Feature | Pro 3.x | Free 2.3.1 |
+| Feature | Pro | Free |
 |---|:---:|:---:|
 | **The basics** | | |
 | Multiple IMAP/SMTP accounts, SSL/TLS & STARTTLS (AmiSSL) | ✔ | ✔ |
