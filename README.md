@@ -13,8 +13,7 @@
 [![Support via PayPal](https://img.shields.io/badge/Support%20via-PayPal-0070BA?logo=paypal&logoColor=white)](https://paypal.me/andiweli)
 
 > [!IMPORTANT]
-> Starting with version 3.0, AmiMAIL will be available [also on itch.io](https://andiweli.itch.io/amimail) as a more professional paid product.  
-> A great deal of time and effort has gone into this project, and in return, you get a product that has become highly refined. The program will of course continue to be free available on Aminet and GitHub, but without any further feature improvements (only security updates), which is more than sufficient for basic needs. However, if you would like to support my work and future development, you can purchase the paid version on [itch.io](https://andiweli.itch.io/amimail) where you will receive future feature updates as well.  
+> The program will continue to be free available on [Aminet](https://aminet.net/package/comm/mail/AmiMAIL) and [GitHub](https://github.com/Andiweli/AmiMAIL) with service and performance updates but without further features. However, if you would like to support my work and future development, you can purchase the [paid version 3.x on itch.io](https://andiweli.itch.io/amimail) where you will receive new features and design optimisations. 
 > Thank you so much for your support!
 
 ## 🌐 About
