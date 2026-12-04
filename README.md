@@ -12,6 +12,11 @@
 [![Join The Lair on Discord](https://img.shields.io/badge/Discord-The%20Lair-5865F2?logo=discord&logoColor=white)](https://discord.gg/AB3WVBqD5G)
 [![Support via PayPal](https://img.shields.io/badge/Support%20via-PayPal-0070BA?logo=paypal&logoColor=white)](https://paypal.me/andiweli)
 
+<a href="https://andiweli.itch.io/amimail">
+  <img src="https://raw.githubusercontent.com/Andiweli/andiweli.github.io/21e22c47e78104160a9810a07dec1cefe845c3d6/images/badge-color.svg"
+       alt="Get AmiMAIL on itch.io" width="160">
+</a>
+
 > [!IMPORTANT]
 > The program will continue to be free available on [Aminet](https://aminet.net/package/comm/mail/AmiMAIL) and [GitHub](https://github.com/Andiweli/AmiMAIL) with service and performance updates but without further features. However, if you would like to support my work and future development, you can purchase the [paid version 3.x on itch.io](https://andiweli.itch.io/amimail) where you will receive new features and design optimisations. 
 > Thank you so much for your support!
