@@ -23,7 +23,7 @@
 
 ## 🌐 About
 
-AmiMAIL Free is a lightweight native **Email client for AmigaOS 3.2+** (NOT AmigaOS 3.9, 4.x or Coffin because those are older). It provides a classic ReAction interface while connecting directly to any **IMAP and SMTP over AmiSSL/TLS**. Messages remain on the server and are accessed live through IMAP. AmiMAIL does **not** maintain a local offline mail database.
+AmiMAIL Free is a lightweight native **Email client for AmigaOS 3.2+**, 3.3 Beta, 3.9/Coffin and 4.1. It provides a classic ReAction interface while connecting directly to any **IMAP and SMTP over AmiSSL/TLS**. Messages remain on the server and are accessed live through IMAP. AmiMAIL does **not** maintain a local offline mail database.
 
 ![AmiMAIL App screen](https://github.com/Andiweli/AmiMAIL/blob/main/images/amimail1.jpg)
 ![AmiMAIL App screen with configuration requester](https://github.com/Andiweli/AmiMAIL/blob/main/images/amimail2.jpg)
@@ -91,9 +91,9 @@ A native AmigaOS 3.2+ mail client with a ReAction interface.
 | Herald notifications, English & German interface | ✔ | ✔ |
 | **Systems** | | |
 | AmigaOS 3.2 / 3.3 | ✔ | ✔ |
-| AmigaOS 3.9 (with or without BoingBags) & AmigaOS 4.1 – one executable | ✔ | ✘ |
-| Mouse wheel via NewMouse on OS 3.9 | ✔ | ✘ |
-| ReAction version check – clear message instead of a crash | ✔ | ✘ |
+| AmigaOS 3.9 (with or without BoingBags) & AmigaOS 4.1 – one executable | ✔ | ✔ |
+| Mouse wheel | ✔ | ✔ |
+| ReAction version check – clear message instead of a crash | ✔ | ✔ |
 | **HTML view (new in 3.4)** | | |
 | HTML mails with layout: tables, colors, fonts, links | ✔ | ✘ |
 | Embedded images (GIF, PNG, JPEG, BMP) | ✔ | ✘ |
@@ -112,20 +112,16 @@ A native AmigaOS 3.2+ mail client with a ReAction interface.
 | Apply settings to all accounts, folder state per account | ✔ | ✘ |
 | Address book autocomplete in To, Cc and Bcc | ✔ | ✘ |
 | Multiple attachments at once & drag & drop from Workbench | ✔ | ✘ |
-| Send confirmation with retry on failure | ✔ | ✘ |
 | "Add sender to contacts" & improved vCard/CSV import | ✔ | ✘ |
 | **Security & reliability** | | |
 | Clear TLS & certificate messages (self-signed, expired, wrong host) | ✔ | ✘ |
 | Credentials never left in freed memory | ✔ | ✘ |
-| Auto-reconnect when the IMAP server drops the connection | ✔ | ✘ |
-| More tolerant decoding (broken MIME, Windows-1252) | ✔ | ✘ |
-| AmiSSL crash on OS 3.3 fixed | ✔ | ✘ |
 | **Updates & extras** | | |
 | Future new features | ✔ | ✘ |
 | Future service updates | ✔ | ✔ |
 | Price | from 7.99 € | Free (this repo & Aminet) |
 
-**[Get AmiMAIL Pro on itch.io](https://andiweli.itch.io/amimail)** for HTML mail, OS 3.9/4.1 support and ongoing development – or start with AmiMAIL Free and upgrade later.
+**[Get AmiMAIL Pro on itch.io](https://andiweli.itch.io/amimail)** for HTML mail, conversation-view, subject-search, mail-header and much more as well as support and ongoing development – or start with AmiMAIL Free and upgrade later.
 
 ## 🔐 Account Security
 
@@ -163,7 +159,7 @@ them, and remove unneeded copies only while AmiMAIL is not running.
 
 ## ⚙️ Requirements
 
-- **AmigaOS 3.2+** or **AmigaOS 3.3 Beta**
+- **AmigaOS 3.2+**, 3.3 Beta, 3.9/Coffin or 4.1
 - 68020 CPU or newer
 - ReAction
 - TCP/IP stack with `bsdsocket.library` V4
