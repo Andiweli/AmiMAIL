@@ -21,6 +21,9 @@
 > The program will continue to be free available on [Aminet](https://aminet.net/package/comm/mail/AmiMAIL) and [GitHub](https://github.com/Andiweli/AmiMAIL) with service and performance updates but without further features. However, if you would like to support my work and future development, you can purchase the [paid version 3.x on itch.io](https://andiweli.itch.io/amimail) where you will receive new features and design optimisations. 
 > Thank you so much for your support!
 
+> [!NOTE]
+> **AmiMAIL is now also available as a boxed version!** For those who like to hold something physical in their hands, AmiMAIL can now be purchased from the [APC-TCP Amiga online shop](https://www.amigashop.org/product_info.php?products_id=521) for €19.
+
 ## 🌐 About
 
 AmiMAIL Free is a lightweight native **Email client for AmigaOS 3.2+**, 3.3 Beta, 3.9/Coffin and 4.1. It provides a classic ReAction interface while connecting directly to any **IMAP and SMTP over AmiSSL/TLS**. Messages remain on the server and are accessed live through IMAP. AmiMAIL does **not** maintain a local offline mail database.
